@@ -1,0 +1,5 @@
+echo *.pyc
+__pycache__/
+.venv/
+data/
+*.egg-info/
