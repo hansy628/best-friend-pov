@@ -10,4 +10,5 @@ dependencies = [
     "opencv-python",
     "numpy",
     "ultralytics",
+    "bleak",
 ]

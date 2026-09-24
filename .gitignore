@@ -1,5 +1,35 @@
+# --- data: recordings stay off GitHub (16 GB, and they contain people) ---
+data/
+*.mp4
+*.insv
+*.lrv
+*.imu.csv
+*.mocopi.csv
+
+# --- reports embed POV frames of identifiable people: share privately ---
+*_report/
+walks_compared.html
+
+# --- third-party SDK: redistribution is restricted by its own EULA ---
+mocopi-sensor-data-reader_v1.0.0/
+
+# --- python ---
 *.pyc
 __pycache__/
 .venv/
-data/
 *.egg-info/
+build/
+dist/
+
+# --- models (downloaded on demand) ---
+*.pt
+
+# --- macOS ---
+.DS_Store
+**/.DS_Store
+
+# --- office temp/lock files ---
+~$*
+
+# --- desktop app scratch ---
+Claude outputs/
